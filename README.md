@@ -1,11 +1,18 @@
-<div align="center">
+# Ebony Restaurant - Luxury Dining Landing Page
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A premium, modern, and mobile-responsive one-page website designed for Ebony Restaurant in Bengaluru. This project focuses on driving high conversion rates (reservations, calls, WhatsApp messages) while maintaining a sophisticated, high-end visual aesthetic.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Hero Section:** High-impact visual introduction with clear calls-to-action for table reservations and direct contact.
+- **Signature Menu Showcase:** Elegant grid presentation of signature dishes featuring smooth hover animations.
+- **Image Gallery:** Photo gallery highlighting the restaurant's culinary creations and atmosphere.
+- **Testimonials:** Guest experiences displayed with premium typography and styling.
+- **Contact & Location:** Quick-access links for Phone, WhatsApp, and Google Maps directions.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Tech Stack
 
-</div>
+- **Framework:** React 19, TypeScript, Vite
+- **Styling:** Tailwind CSS v4
+- **Animations:** Motion (Framer Motion)
+- **Icons:** Lucide React
